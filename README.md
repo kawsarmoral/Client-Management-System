@@ -4,9 +4,8 @@ ClientSphere is a polished, responsive client relationship management (CRM) demo
 
 ## Live website
 
-After publishing, your website will be available at:
 
-`https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/`
+ https://kawsarmoral.github.io/Client-Management-System/
 
 The public landing page and Client Portal open automatically at the website URL. Select **Team workspace** in the top navigation to open the admin login.
 
@@ -126,9 +125,9 @@ The admin credentials and application logic are client-side. Anyone can inspect 
 
 ## Developer
 
-- Developer: [Add your name]
-- GitHub: [Add your GitHub profile]
-- Email: [Add your email address]
+- Developer: Kawsar Moral
+- GitHub: https://github.com/kawsarmoral
+- Email: kawsherahammad55@gmail.com
 
 ## License
 
